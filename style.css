@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: #FFF8EF;
+  color: #3B342C;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+  line-height: 1.8;
+}
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 48px 24px 96px;
+}
+h1 {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+h2 {
+  font-size: 19px;
+  font-weight: 800;
+  margin-top: 36px;
+}
+p, li {
+  font-size: 16px;
+}
+a {
+  color: #28A968;
+}
+.nav {
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+.nav a {
+  margin-right: 16px;
+}
+.footnote {
+  margin-top: 48px;
+  color: #A99C8C;
+  font-size: 13px;
+}
